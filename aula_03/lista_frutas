@@ -1,0 +1,15 @@
+frutas = ["Maçã", "Banana", "Morango", "Uva", "Abacaxi"]
+
+print("Minha lista de frutas:")
+print(frutas)
+
+print(f"A primeira fruta da lista é: {frutas[0]}")
+print(f"A terceira fruta da lista é: {frutas[2]}")
+
+frutas.append("Melancia")
+print("Lista após adicionar Melancia:")
+
+
+print("Exibindo as frutas organizadas:")
+for fruta in frutas:
+    print(f"- {fruta}")
